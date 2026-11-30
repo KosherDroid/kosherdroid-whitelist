@@ -12,7 +12,7 @@
   "com.tranzmate Transportation",
   "com.google.android.projection.gearhead Productivity",
   "com.google.android.calculator Productivity",
-  "com.google.android.gm Productivity",
+  "com.google.android.gm Communication",
   "com.google.android.contacts Productivity",
   "com.google.android.apps.photosgo Productivity",
   "com.google.android.inputmethod.latin Productivity",
@@ -20,7 +20,7 @@
   "com.lionscribe.elist Productivity",
   "com.riteshsahu.SMSBackupRestore Productivity",
   "com.google.android.apps.nbu.files Productivity",
-  "com.google.android.apps.messaging Productivity",
+  "com.google.android.apps.messaging Communication",
   "in.krosbits.musicolet Productivity",
   "fm.jewishmusic.application Audio",
   "app.tfs.prod Audio",
@@ -31,7 +31,8 @@
   "com.karriapps.smartsiddurlite Religious",
   "com.wakdev.wdnfc Productivity",
   "com.google.android.keep Productivity",
-  "com.google.android.apps.tycho compatibility"
+  "com.google.android.apps.tycho compatibility",
+  "com.tzibbur.app Communication"
 ]
 
 
