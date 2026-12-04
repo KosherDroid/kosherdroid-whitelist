@@ -32,7 +32,8 @@
   "com.wakdev.wdnfc Productivity",
   "com.google.android.keep Productivity",
   "com.google.android.apps.tycho compatibility",
-  "com.tzibbur.app Communication"
+  "com.tzibbur.app Communication",
+  "gr.nikolasspyr.integritycheck compatibility"
 ]
 
 
